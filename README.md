@@ -69,7 +69,6 @@
 
 [![NumPy](https://skillicons.dev/icons?i=numpy)](https://numpy.org/)
 [![Pandas](https://skillicons.dev/icons?i=pandas)](https://pandas.pydata.org/)
-[![Matplotlib](https://skillicons.dev/icons?i=matplotlib)](https://matplotlib.org/)
 [![Jupyter](https://skillicons.dev/icons?i=jupyter)](https://jupyter.org/)
 
 **Pandas • NumPy • Matplotlib • Seaborn**
@@ -95,8 +94,7 @@
 [![HTML](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Node.js](https://skillicons.dev/icons?i=nodejs)](https://nodejs.org/)
-[![Express](https://skillicons.dev/icons?i=express)](https://expressjs.com/)
+
 
 ---
 
@@ -105,7 +103,6 @@
 [![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
 [![VS Code](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/)
-[![Figma](https://skillicons.dev/icons?i=figma)](https://www.figma.com/)
 
 ---
 
@@ -113,15 +110,11 @@
 
 🔹 **Data Cleaning & Preprocessing**
 
-🔹 **Exploratory Data Analysis (EDA)**
-
 🔹 **SQL Querying**
 
 🔹 **Data Visualization**
 
 🔹 **Dashboard Development**
-
-🔹 **Statistical Analysis**
 
 🔹 **Problem Solving**
 
