@@ -1,37 +1,31 @@
-````markdown
 <h1 align="center">✨ Hey, I'm Mansi Patil 👩‍💻</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Data+Analyst;Data+Visualization+Enthusiast;SQL+%7C+Python+%7C+Power+BI;Business+Intelligence+Enthusiast;Turning+Data+Into+Insights+📊;Building+Impactful+Dashboards+🚀&center=true&width=700&height=50">
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MansiPatil1400&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Computer+Engineer;Data+Analytics+Enthusiast;Python+%7C+SQL+%7C+Power+BI;Building+Real-World+Projects+🚀;Always+Learning+%26+Growing+✨&center=true&width=700&height=50">
 </p>
 
 ---
 
 # 🌸 About Me
 
-<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<img align="right" alt="Coding" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-👩‍💻 **Computer Engineering Graduate**
-
-🎓 **R.C. Patel Institute of Technology**
-
+👩‍💻 **Computer Engineering Student** 🎓 **R.C. Patel Institute of Technology**  
 📍 **Maharashtra, India**
 
-📊 I love turning **raw data into meaningful insights and impactful dashboards**
+💡 I love building **real-world impactful projects**
 
 🚀 Currently working on **Data Analytics & Visualization Projects**
 
-🧠 Exploring **SQL, Python, Excel, Power BI & Tableau**
+🧠 Exploring **Python, SQL, Excel, Power BI & Tableau**
 
-🔎 Interested in **Data Cleaning, Data Visualization & Business Intelligence**
+📊 Interested in **Data Analysis, Data Visualization & Business Intelligence**
 
-🔥 Strong interest in **data-driven problem solving & business insights**
+🔥 Strong interest in **problem solving, technology & innovation**
 
 ☁️ Exploring **Google Cloud & Cloud Technologies**
+
+<br clear="right"/>
 
 ---
 
@@ -45,7 +39,9 @@
 
 ✨ **SQL & Python Data Analysis**
 
-✨ **Exploratory Data Analysis**
+✨ **Exploratory Data Analysis Projects**
+
+✨ **Cloud & Technology Projects**
 
 ---
 
@@ -53,299 +49,103 @@
 
 ## 🐍 Programming & Query Languages
 
-<a href="https://www.python.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=python" alt="Python"/>
-</a>
-
-<a href="https://www.mysql.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=mysql" alt="SQL"/>
-</a>
-
-<a href="https://www.r-project.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=r" alt="R"/>
-</a>
+[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
+[![SQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
+[![R](https://skillicons.dev/icons?i=r)](https://www.r-project.org/)
+[![Java](https://skillicons.dev/icons?i=java)](https://www.java.com/)
+[![C](https://skillicons.dev/icons?i=c)](https://www.c-language.org/)
 
 ---
 
-## 📊 Data Analysis & Visualization
+## 📊 Data Analytics & Visualization
 
-<a href="https://www.microsoft.com/power-platform/products/power-bi" target="_blank">
-<img src="https://skillicons.dev/icons?i=powerbi" alt="Power BI"/>
-</a>
-
-<a href="https://www.tableau.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=tableau" alt="Tableau"/>
-</a>
-
-<a href="https://www.microsoft.com/microsoft-365/excel" target="_blank">
-<img src="https://skillicons.dev/icons?i=excel" alt="Excel"/>
-</a>
+[![Power BI](https://skillicons.dev/icons?i=powerbi)](https://www.microsoft.com/power-platform/products/power-bi)
+[![Tableau](https://skillicons.dev/icons?i=tableau)](https://www.tableau.com/)
+[![Excel](https://skillicons.dev/icons?i=excel)](https://www.microsoft.com/microsoft-365/excel)
 
 ---
 
-## 📚 Python Data Libraries
+## 📚 Python Libraries
 
-<a href="https://numpy.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=numpy" alt="NumPy"/>
-</a>
+[![NumPy](https://skillicons.dev/icons?i=numpy)](https://numpy.org/)
+[![Pandas](https://skillicons.dev/icons?i=pandas)](https://pandas.pydata.org/)
+[![Matplotlib](https://skillicons.dev/icons?i=matplotlib)](https://matplotlib.org/)
+[![Jupyter](https://skillicons.dev/icons?i=jupyter)](https://jupyter.org/)
 
-<a href="https://pandas.pydata.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=pandas" alt="Pandas"/>
-</a>
-
-<a href="https://matplotlib.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=matplotlib" alt="Matplotlib"/>
-</a>
-
-<a href="https://jupyter.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=jupyter" alt="Jupyter"/>
-</a>
+**Pandas • NumPy • Matplotlib • Seaborn**
 
 ---
 
 ## 🗄️ Databases
 
-<a href="https://www.mysql.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/>
-</a>
-
-<a href="https://www.mongodb.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB"/>
-</a>
+[![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
+[![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://www.mongodb.com/)
 
 ---
 
 ## ☁️ Cloud & Platforms
 
-<a href="https://cloud.google.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=gcp" alt="Google Cloud"/>
-</a>
-
-<a href="https://azure.microsoft.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=azure" alt="Microsoft Azure"/>
-</a>
+[![Google Cloud](https://skillicons.dev/icons?i=gcp)](https://cloud.google.com/)
+[![Azure](https://skillicons.dev/icons?i=azure)](https://azure.microsoft.com/)
 
 ---
 
-## 💻 Additional Technologies
+## 💻 Web & Development
 
-<a href="https://www.java.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=java" alt="Java"/>
-</a>
-
-<a href="https://www.c-language.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=c" alt="C"/>
-</a>
+[![HTML](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Node.js](https://skillicons.dev/icons?i=nodejs)](https://nodejs.org/)
+[![Express](https://skillicons.dev/icons?i=express)](https://expressjs.com/)
 
 ---
 
 ## 🧰 Tools
 
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=git" alt="Git"/>
-</a>
-
-<a href="https://github.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=github" alt="GitHub"/>
-</a>
-
-<a href="https://code.visualstudio.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=vscode" alt="VS Code"/>
-</a>
-
+[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
+[![VS Code](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/)
+[![Figma](https://skillicons.dev/icons?i=figma)](https://www.figma.com/)
 
 ---
 
-# 🧠 Core Data Analytics Skills
+# 🧠 Core Skills
 
-📌 **Data Cleaning & Preprocessing**
+🔹 **Data Cleaning & Preprocessing**
 
-📌 **SQL Querying & Data Manipulation**
+🔹 **Exploratory Data Analysis (EDA)**
 
-📌 **Data Visualization**
+🔹 **SQL Querying**
 
-📌 **Dashboard Development**
+🔹 **Data Visualization**
 
-📌 **Data Transformation**
+🔹 **Dashboard Development**
 
-📌 **Business Intelligence**
+🔹 **Statistical Analysis**
 
-📌 **Business Insights**
+🔹 **Problem Solving**
 
-📌 **Problem Solving**
+🔹 **Business Insights**
+
+🔹 **Database Management**
+
+🔹 **Software Development**
 
 ---
 
 # 📈 Data Analytics Workflow
 
 ```text
-📥 Collect Data
-      ↓
-🧹 Clean & Preprocess
-      ↓
-🔄 Transform Data
-      ↓
-🔎 Explore & Analyze
-      ↓
-📊 Visualize Data
-      ↓
+📥 Collect
+   ↓
+🧹 Clean
+   ↓
+🔄 Transform
+   ↓
+🔎 Analyze
+   ↓
+📊 Visualize
+   ↓
 💡 Generate Insights
-      ↓
-🎯 Support Business Decisions
-````
-
----
-
-# 🚀 Featured Projects
-
-## 🧪 AI-Enhanced Drug Discovery Assistant
-
-An AI-powered project designed to assist with biomedical data exploration and drug discovery by combining AI with biomedical datasets and APIs.
-
-### 🔹 Key Areas
-
-* Target Identification
-* Hit Discovery
-* Compound Analysis
-* Biomedical Data Exploration
-* AI-Assisted Insights
-
-### 🛠️ Technologies
-
-`Python` `AI` `APIs` `React` `Supabase` `Data Analysis`
-
----
-
-## 📊 Data Analytics & Visualization Projects
-
-Projects focused on transforming raw datasets into meaningful insights through data cleaning, exploratory analysis and visualization.
-
-### 🔹 Skills Used
-
-`Python` `SQL` `Excel` `Power BI` `Tableau`
-
-### 🔹 Focus Areas
-
-* Data Cleaning
-* Exploratory Data Analysis
-* KPI Analysis
-* Dashboard Creation
-* Trend Analysis
-* Business Insights
-
----
-
-## 🎙️ Speech-to-Text Converter
-
-A Python-based application that converts spoken language into text using speech recognition and real-time audio processing.
-
-### 🛠️ Technologies
-
-`Python` `SpeechRecognition` `PyAudio`
-
----
-
-## 📅 Appointment Management System
-
-A web-based appointment management system with role-based access, appointment booking and approval workflows.
-
-### 🛠️ Technologies
-
-`HTML` `CSS` `JavaScript` `PHP` `MySQL`
-
----
-
-# 🏆 Achievements & Experience
-
-🏆 **Java Intern — R3 Systems India Private Limited**
-
-🏆 **Infosys Springboard Pragati: Path to Future Program**
-
-🏆 **Google Cloud Facilitator Program**
-
-🏆 **Google Cloud Arcade**
-
-🏆 **Google Girl Hackathon**
-
-🏆 **Cloud & Technology Learning Pathways**
-
-🏆 **100+ Quiz Completion Badge**
-
----
-
-# 🎓 Education
-
-### 🎓 Bachelor of Technology — Computer Engineering
-
-**R.C. Patel Institute of Technology**
-
-**2022 – 2026**
-
----
-
-# 📚 Currently Learning
-
-🐍 **Python for Data Analysis**
-
-🗄️ **SQL**
-
-📊 **Power BI**
-
-📈 **Tableau**
-
-📗 **Advanced Excel**
-
-📐 **Statistics for Data Analytics**
-
-💼 **Business Intelligence**
-
----
-
-# 🎯 Career Goal
-
-I aim to build my career as a **Data Analyst**, using data to solve real-world business problems, uncover meaningful patterns, create impactful dashboards and deliver actionable insights that support better decision-making.
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="mailto:mansipatil0334@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/mansipatil14/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/MansiPatil1400">
-<img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-# 💫 Quote
-
-> **"Turning Data into Insights, and Insights into Impact."** 📊
-
----
-
-# 🎯 Fun Side
-
-☕ **Coffee + Data = Productivity**
-
-🎧 **Music while working**
-
-💡 **Always curious to learn something new**
-
----
-
-<p align="center">
-
-✨ <b>Keep Learning | Keep Analyzing | Keep Growing 🚀</b> ✨
-
-</p>
-```
+   ↓
+🎯 Make Better Decisions
