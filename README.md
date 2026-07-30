@@ -10,7 +10,7 @@
 
 <img align="right" alt="Coding" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-👩‍💻 **Computer Engineering Student** 🎓 **R.C. Patel Institute of Technology**  
+👩‍💻 **Computer Engineering Graduate** 🎓 **R.C. Patel Institute of Technology**  
 📍 **Maharashtra, India**
 
 💡 I love building **real-world impactful projects**
